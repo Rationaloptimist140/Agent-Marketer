@@ -5,6 +5,12 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>$service_name — independent audit of your Meta and Google Ads spend</title>
 <meta name="description" content="A fixed-price $price audit that shows which of your Meta or Google ads are wasting money, what to pause and where to move the budget. No account access needed.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="AdWaste Audit — find the ad spend that isn't paying you back">
+<meta property="og:description" content="Fixed-price audit of your Meta or Google ads. Report in 2 working days. Full refund if we find less than £79 of avoidable spend. No account access needed.">
+<meta property="og:url" content="https://www.adwasteaudit.uk/">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%231b2b44'/%3E%3Ctext x='32' y='44' font-family='Georgia,serif' font-size='36' fill='%23ffffff' text-anchor='middle'%3EA%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Serif:wght@500;600&display=swap" rel="stylesheet">
@@ -60,6 +66,7 @@ section.wash{background:var(--wash)}
 .sample td.r{text-align:right;white-space:nowrap}
 .tag{display:inline-block;font-size:.72rem;font-weight:600;padding:2px 8px;border-radius:4px}
 .tag.pause{background:#fbeaea;color:#8f1d1d}.tag.scale{background:#e6f2ec;color:#1f5c40}.tag.keep{background:#eef0f3;color:#3a4555}
+.wastebar{display:flex;height:10px;border-radius:5px;overflow:hidden;margin:14px 18px 4px}.wastebar .w{background:#c0392b;width:38%}.wastebar .g{background:#2f6f4f;width:62%}.wastelabels{display:flex;justify-content:space-between;margin:4px 18px 0;font-size:.75rem;color:var(--muted)}
 .sample .foot{padding:12px 18px;border-top:1px solid var(--line);font-size:.8rem;color:var(--muted);background:var(--wash)}
 
 /* grids */
@@ -117,6 +124,7 @@ footer p{margin:0 0 8px}
   .actions .btn{width:100%;text-align:center}
   .card{padding:24px}
 }
+.stickycta{display:none}@media (max-width:640px){.stickycta{display:block;position:fixed;left:0;right:0;bottom:0;background:var(--paper);border-top:1px solid var(--line);padding:10px 16px;z-index:10}.stickycta .btn{width:100%;text-align:center}body{padding-bottom:72px}}
 @media print{.top nav,.actions,.cta{display:none}}
 </style>
 </head>
@@ -165,6 +173,8 @@ footer p{margin:0 0 8px}
         <tr><td>Subscription offer</td><td class="r">£452</td><td class="r"><span class="tag scale">Scale</span></td></tr>
         <tr><td>Roast date on every bag</td><td class="r">£371</td><td class="r"><span class="tag keep">Keep</span></td></tr>
       </table>
+      <div class="wastebar" aria-hidden="true"><div class="w"></div><div class="g"></div></div>
+      <div class="wastelabels"><span>38% avoidable</span><span>62% working</span></div>
       <div class="foot">Every ad ranked, with the reasoning and an approval checklist.</div>
     </figure>
   </div>
@@ -230,7 +240,7 @@ footer p{margin:0 0 8px}
     <div>
       <p class="eyebrow">Price</p>
       <h2>One fixed price. No subscription.</h2>
-      <p>For businesses spending $min_monthly_spend or more a month on Meta or Google Ads. At that level, finding even a tenth of one month's spend covers the cost of the report.</p>
+      <p>For businesses spending $min_monthly_spend or more a month on Meta or Google Ads. At that level the audit costs less than 8% of one month's ad spend — and if we don't find at least $price of avoidable spend, it's refunded in full.</p>
       <div class="guarantee">
         <h3>Our guarantee</h3>
         <p>If we don't find at least $price of avoidable spend, we refund you in full. No forms, no argument.</p>
@@ -295,5 +305,6 @@ footer p{margin:0 0 8px}
   </div>
 </footer>
 
+<div class="stickycta"><a class="btn" href="$booking_url">Book your audit — $price</a></div>
 </body>
 </html>
