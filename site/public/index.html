@@ -4,7 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>AdWaste Audit — independent audit of your Meta and Google Ads spend</title>
-<meta name="description" content="A fixed-price £99 audit that shows which of your Meta or Google ads are wasting money, what to pause and where to move the budget. No account access needed.">
+<meta name="description" content="A fixed-price £79 audit that shows which of your Meta or Google ads are wasting money, what to pause and where to move the budget. No account access needed.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="AdWaste Audit — find the ad spend that isn't paying you back">
+<meta property="og:description" content="Fixed-price audit of your Meta or Google ads. Report in 2 working days. Full refund if we find less than £79 of avoidable spend. No account access needed.">
+<meta property="og:url" content="https://www.adwasteaudit.uk/">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%231b2b44'/%3E%3Ctext x='32' y='44' font-family='Georgia,serif' font-size='36' fill='%23ffffff' text-anchor='middle'%3EA%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Serif:wght@500;600&display=swap" rel="stylesheet">
@@ -60,6 +66,7 @@ section.wash{background:var(--wash)}
 .sample td.r{text-align:right;white-space:nowrap}
 .tag{display:inline-block;font-size:.72rem;font-weight:600;padding:2px 8px;border-radius:4px}
 .tag.pause{background:#fbeaea;color:#8f1d1d}.tag.scale{background:#e6f2ec;color:#1f5c40}.tag.keep{background:#eef0f3;color:#3a4555}
+.wastebar{display:flex;height:10px;border-radius:5px;overflow:hidden;margin:14px 18px 4px}.wastebar .w{background:#c0392b;width:38%}.wastebar .g{background:#2f6f4f;width:62%}.wastelabels{display:flex;justify-content:space-between;margin:4px 18px 0;font-size:.75rem;color:var(--muted)}
 .sample .foot{padding:12px 18px;border-top:1px solid var(--line);font-size:.8rem;color:var(--muted);background:var(--wash)}
 
 /* grids */
@@ -117,6 +124,7 @@ footer p{margin:0 0 8px}
   .actions .btn{width:100%;text-align:center}
   .card{padding:24px}
 }
+.stickycta{display:none}@media (max-width:640px){.stickycta{display:block;position:fixed;left:0;right:0;bottom:0;background:var(--paper);border-top:1px solid var(--line);padding:10px 16px;z-index:10}.stickycta .btn{width:100%;text-align:center}body{padding-bottom:72px}}
 @media print{.top nav,.actions,.cta{display:none}}
 </style>
 </head>
@@ -129,7 +137,7 @@ footer p{margin:0 0 8px}
       <a href="#how">How it works</a>
       <a href="#export">Export guide</a>
       <a href="#faq">FAQ</a>
-      <a class="btn" href="https://buy.stripe.com/9B628reWefaW51vaHbcMM01">Book an audit</a>
+      <a class="btn" href="https://buy.stripe.com/7sYdR901k6Eq8dH3eJcMM02">Book an audit</a>
     </nav>
   </div>
 </header>
@@ -142,12 +150,12 @@ footer p{margin:0 0 8px}
       <h1>Find the ad spend that isn&#x27;t paying you back.</h1>
       <p class="lede" style="margin-top:20px">Send us a spreadsheet export from your ads account. Within 2 working days you receive a clear report showing which ads are wasting money, what to pause, and where to move the budget.</p>
       <div class="actions">
-        <a class="btn" href="https://buy.stripe.com/9B628reWefaW51vaHbcMM01">Book your audit — £99</a>
+        <a class="btn" href="https://buy.stripe.com/7sYdR901k6Eq8dH3eJcMM02">Book your audit — £79</a>
         <a class="btn ghost" href="https://hyperagent.com/s/6SJq2B0TmD4E3PZZI4nfHA" target="_blank" rel="noopener noreferrer">See a sample report</a>
       </div>
       <ul class="assure">
         <li>No access to your ads account needed</li>
-        <li>Full refund if we find less than £99 of avoidable spend</li>
+        <li>Full refund if we find less than £79 of avoidable spend</li>
         <li>Your data is deleted once the report is delivered</li>
       </ul>
     </div>
@@ -156,7 +164,7 @@ footer p{margin:0 0 8px}
       <div class="head"><span>Sample report</span><span>Fictional data</span></div>
       <div class="fig">
         <small>Avoidable spend found, last 30 days</small>
-        <strong>£997</strong>
+        <strong>£797</strong>
         <p>38% of £2,645 went to ads with no conversions or a cost per conversion far above target.</p>
       </div>
       <table>
@@ -165,6 +173,8 @@ footer p{margin:0 0 8px}
         <tr><td>Subscription offer</td><td class="r">£452</td><td class="r"><span class="tag scale">Scale</span></td></tr>
         <tr><td>Roast date on every bag</td><td class="r">£371</td><td class="r"><span class="tag keep">Keep</span></td></tr>
       </table>
+      <div class="wastebar" aria-hidden="true"><div class="w"></div><div class="g"></div></div>
+      <div class="wastelabels"><span>38% avoidable</span><span>62% working</span></div>
       <div class="foot">Every ad ranked, with the reasoning and an approval checklist.</div>
     </figure>
   </div>
@@ -188,7 +198,7 @@ footer p{margin:0 0 8px}
     <p class="eyebrow">How it works</p>
     <h2>Four steps, about five minutes of your time</h2>
     <ol class="steps">
-      <li><h3>Pay</h3><p>Pay £99 securely by card via Stripe. You'll get an emailed receipt.</p></li>
+      <li><h3>Pay</h3><p>Pay £79 securely by card via Stripe. You'll get an emailed receipt.</p></li>
       <li><h3>Export</h3><p>Download the last 30 days from Meta Ads Manager or Google Ads as a CSV file. The guide below shows exactly where to click.</p></li>
       <li><h3>Email</h3><p>Email your export to hello@adwasteaudit.uk and tell us the most you'd happily pay for one sale or lead.</p></li>
       <li><h3>Receive</h3><p>Your report arrives by email within 2 working days, with an optional 15-minute walkthrough call.</p></li>
@@ -230,10 +240,10 @@ footer p{margin:0 0 8px}
     <div>
       <p class="eyebrow">Price</p>
       <h2>One fixed price. No subscription.</h2>
-      <p>For businesses spending £1,000 or more a month on Meta or Google Ads. At that level, finding even a tenth of one month's spend covers the cost of the report.</p>
+      <p>For businesses spending £1,000 or more a month on Meta or Google Ads. At that level the audit costs less than 8% of one month's ad spend — and if we don't find at least £79 of avoidable spend, it's refunded in full.</p>
       <div class="guarantee">
         <h3>Our guarantee</h3>
-        <p>If we don't find at least £99 of avoidable spend, we refund you in full. No forms, no argument.</p>
+        <p>If we don't find at least £79 of avoidable spend, we refund you in full. No forms, no argument.</p>
       </div>
       <div class="fit">
         <div><h3>A good fit if you</h3><ul><li>Spend £1,000+ a month on ads</li><li>Track sales or leads as conversions</li><li>Want a second opinion without a retainer</li></ul></div>
@@ -242,7 +252,7 @@ footer p{margin:0 0 8px}
     </div>
     <div class="card">
       <p class="eyebrow">Ad spend audit</p>
-      <div class="amount">£99<span>one-off</span></div>
+      <div class="amount">£79<span>one-off</span></div>
       <ul>
         <li>Full review of the last 30 days, ad by ad</li>
         <li>Avoidable spend figure, with the calculation shown</li>
@@ -251,7 +261,7 @@ footer p{margin:0 0 8px}
         <li>Optional 15-minute walkthrough call</li>
         <li>Delivered within 2 working days</li>
       </ul>
-      <a class="btn" href="https://buy.stripe.com/9B628reWefaW51vaHbcMM01">Book your audit</a>
+      <a class="btn" href="https://buy.stripe.com/7sYdR901k6Eq8dH3eJcMM02">Book your audit</a>
       <p class="note" style="margin:14px 0 0"><strong>Founding clients:</strong> our first 10 clients also receive a free re-audit after 30 days, in return for honest feedback.</p>
     </div>
   </div>
@@ -264,7 +274,7 @@ footer p{margin:0 0 8px}
     <details><summary>Do you need access to my ads account?</summary><div class="inner"><p>No. A spreadsheet export is all we need. We never ask for passwords or account access, and we make no changes to your account.</p></div></details>
     <details><summary>What counts as "avoidable spend"?</summary><div class="inner"><p>Spend on ads that produced no conversions, plus, for ads costing more than 1.5 times your target cost per conversion, the spend above what their conversions were worth at your target. The report shows the calculation for every ad.</p></div></details>
     <details><summary>What happens to my data?</summary><div class="inner"><p>It is used only to prepare your report and is deleted once the report is delivered. Founding clients' data is kept until the 30-day re-audit unless they ask us to delete it sooner. We never share it.</p></div></details>
-    <details><summary>What if my account is already well run?</summary><div class="inner"><p>Then you have independent confirmation. If we find less than £99 of avoidable spend, you get a full refund.</p></div></details>
+    <details><summary>What if my account is already well run?</summary><div class="inner"><p>Then you have independent confirmation. If we find less than £79 of avoidable spend, you get a full refund.</p></div></details>
     <details><summary>Is this a guarantee of future results?</summary><div class="inner"><p>No. It is an analysis of your past performance with clear recommendations. What happens after you act depends on your market, offer and creative.</p></div></details>
     <details><summary>Who is behind this?</summary><div class="inner"><p>AdWaste Audit is a service from Crewlet, a UK business building automation for small companies. Questions before booking: <a href="mailto:hello@adwasteaudit.uk">hello@adwasteaudit.uk</a>.</p></div></details>
   </div>
@@ -273,9 +283,9 @@ footer p{margin:0 0 8px}
 <section class="cta">
   <div class="wrap">
     <h2>Find out where your ad budget is leaking</h2>
-    <p class="lede">Fixed price, delivered within 2 working days, refunded if we find less than £99 of avoidable spend.</p>
+    <p class="lede">Fixed price, delivered within 2 working days, refunded if we find less than £79 of avoidable spend.</p>
     <div class="actions">
-      <a class="btn" href="https://buy.stripe.com/9B628reWefaW51vaHbcMM01">Book your audit — £99</a>
+      <a class="btn" href="https://buy.stripe.com/7sYdR901k6Eq8dH3eJcMM02">Book your audit — £79</a>
       <a class="btn ghost" href="https://hyperagent.com/s/6SJq2B0TmD4E3PZZI4nfHA" target="_blank" rel="noopener noreferrer">See a sample report</a>
     </div>
   </div>
@@ -295,5 +305,6 @@ footer p{margin:0 0 8px}
   </div>
 </footer>
 
+<div class="stickycta"><a class="btn" href="https://buy.stripe.com/7sYdR901k6Eq8dH3eJcMM02">Book your audit — £79</a></div>
 </body>
 </html>
